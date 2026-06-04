@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background-image: url("/IMAGE/img3.jpg");
+  background-size: cover;
+  background: linear-gradient(
+      to top,
+      rgba(10, 0, 0, 0.5) 50%,
+      rgba(109, 14, 14, 0.5) 50%
+    )
+    url("/IMAGE/img3.jpg");
+  color: white;
+  height: 105vh;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  height: 60px;
+  width: 100%;
+  align-items: center;
+  font-size: 15px;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgb(16, 15, 15);
+}
+
+.logo {
+  color: rgb(251, 203, 10);
+  font-size: 20px;
+}
+.first {
+  background-color: rgb(255, 173, 8);
+  font-size: 17px;
+  font-weight: bold;
+}
+.top a {
+  text-decoration: none;
+}
+.top a:hover {
+  color: tomato;
+}
+
+.cantiner {
+  text-align: center;
+  margin-top: 50px;
+  position: absolute;
+  left: 20px;
+}
+.cantiner h2 {
+  font-size: 50px;
+  color: rgb(9, 9, 9);
+}
+.cantiner span {
+  color: orange;
+}
+
+.login {
+  border: 2px solid black;
+  height: 350px;
+  width: 400px;
+  padding: 30px;
+  margin: 70px auto;
+  padding: 30px 40px;
+  box-shadow: 0 0 10px rgb(16, 15, 15);
+  position: absolute;
+  left: 80px;
+  color: black;
+}
+
+.login input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  margin: 10px 0;
+  background-color: rgb(215, 208, 197);
+}
+.signup {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.icons {
+  margin-top: 20px;
+}
+.icons i {
+  margin: 0 8px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.login button {
+  font-weight: bold;
+  border-radius: 4px;
+}

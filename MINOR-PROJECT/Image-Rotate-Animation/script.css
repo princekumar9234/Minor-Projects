@@ -1,0 +1,131 @@
+.works-heading {
+  font-size: 50px;
+  font-weight: bolder;
+  text-decoration: underline;
+  text-decoration-color: blue;
+  margin: 40px;
+  margin-bottom: 0px;
+  justify-content: center;
+  display: flex;
+  color: blue;
+}
+
+/* From Uiverse.io by ilkhoeri */
+.works {
+  margin: 0;
+
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wrapper {
+  width: 80%;
+  height: 80%;
+  position: relative;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.inner {
+  --w: 100px;
+  --h: 150px;
+  --translateZ: calc((var(--w) + var(--h)) + 0px);
+  --rotateX: -15deg;
+  --perspective: 1000px;
+  position: absolute;
+  width: var(--w);
+  height: var(--h);
+  top: 25%;
+  left: calc(50% - (var(--w) / 2) - 2.5px);
+  z-index: 2;
+  transform-style: preserve-3d;
+  transform: perspective(var(--perspective));
+  animation: rotating 20s linear infinite; /* */
+}
+@keyframes rotating {
+  from {
+    transform: perspective(var(--perspective)) rotateX(var(--rotateX))
+      rotateY(0);
+  }
+  to {
+    transform: perspective(var(--perspective)) rotateX(var(--rotateX))
+      rotateY(1turn);
+  }
+}
+
+.works-card {
+  position: absolute;
+  border: 2px solid rgba(var(--color-card));
+  border-radius: 12px;
+  overflow: hidden;
+  inset: 0;
+  transform: rotateY(calc((360deg / var(--quantity)) * var(--index)))
+    translateZ(var(--translateZ));
+}
+
+.works-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #0000
+    radial-gradient(
+      circle,
+      rgba(var(--color-card), 0.2) 0%,
+      rgba(var(--color-card), 0.6) 80%,
+      rgba(var(--color-card), 0.9) 100%
+    );
+}
+
+.works-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.contact-color {
+  background-color: #ccdbfd;
+  height: 120vh;
+  overflow: hidden;
+}
+.contact-heading {
+  font-size: 50px;
+  font-weight: bolder;
+  text-decoration: underline;
+  text-decoration-color: blue;
+  margin: 40px;
+  margin-bottom: 0px;
+  justify-content: center;
+  display: flex;
+  color: blue;
+  margin-top: 100px;
+}
+.contact-input {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: 20px;
+  padding: 10px;
+  border: transparent;
+  margin-top: 80px;
+  justify-content: center;
+  margin-left: 480px;
+}
+.button-contact {
+  border: none;
+  width: 100px;
+  margin-left: 190px;
+  padding: 5px;
+}
+input textarea {
+  border: transparent;
+  padding: 20px;
+  margin: 20px;
+}

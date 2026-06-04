@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment form</title>
+    <link rel="stylesheet" href="payform.css" />
+  </head>
+  <body>
+    <div class="cantiner">
+      <form action="" class="items" method="get">
+        <div class="content"></div>
+        <h1 class="head">Payment form:</h1>
+        <hr />
+        <hr />
+        <h2 class="heading-two">Content Information</h2>
+        <hr />
+        <hr />
+        <p>Required fields are followeed by *</p>
+        <hr />
+        <hr />
+        <div class="information">
+          <p>
+            Name :*<input
+              type="text"
+              placeholder="Enter your name:"
+              name="name"
+              id="name"
+              required
+            />
+          </p>
+          <hr />
+          <div>
+            <fieldset class="fieldset">
+              <legend>Gender</legend>
+              Male<input type="radio" name="gender" required /> Female
+              <input type="radio" name="gender" required />
+            </fieldset>
+          </div>
+          <br />
+          <hr />
+          <p>
+            Address :*
+            <textarea
+              name="address"
+              placeholder="Enter your address:"
+              id="address"
+              cols="45"
+              rows="8"
+              required
+            ></textarea>
+          </p>
+          <hr />
+          <p>
+            Email :*<input
+              type="email"
+              placeholder="Enter your email:"
+              name="email"
+              id="Email"
+              required
+            />
+          </p>
+          <hr />
+          <p>
+            Pincode :*
+            <input
+              type="number"
+              placeholder="Enter your pincode:"
+              name="pincode"
+              required
+            />
+          </p>
+        </div>
+        <hr />
+        <div class="Payment">
+          <h2>Payment information:</h2>
+          <p>
+            <select name="card_type" id="card_type">
+              <option value="">--Select a card type--</option>
+              <hr />
+              <option value="visa">Visa</option>
+              <hr />
+              <option value="mastercard">mastercard</option>
+              <hr />
+              <option value="rupay">rupay</option>
+              <hr />
+              <option value="UPI">UPI</option>
+              <hr />
+            </select>
+          </p>
+          <hr />
+          <p>
+            Card-number :*
+            <input
+              type="number"
+              placeholder="Enter your card number:"
+              name="card_type"
+              id="card_type"
+              required
+            />
+          </p>
+          <hr />
+          <p>
+            Expiration Date :*
+            <input type="date" name="exp_date" id="exp_date" required />
+          </p>
+          <hr />
+          <p>
+            CVV
+            <input type="number" name="CVV" id="CVV" />
+          </p>
+        </div>
+        <hr />
+        <div class="button">
+          <button class="button-submit">Submit</button>
+          <button class="button-reset">Reset</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

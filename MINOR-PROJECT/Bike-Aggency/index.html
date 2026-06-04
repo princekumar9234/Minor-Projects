@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CORSA | Engineered Perfection</title>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="container flex items-center justify-between">
+        <a href="#" class="logo">
+          <iconify-icon icon="lucide:zap" width="28" style="color: var(--accent);"></iconify-icon>
+          <span>CORSA</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#inventory">Inventory</a></li>
+          <li><a href="#features">Engineering</a></li>
+          <li><a href="#reviews">Experiences</a></li>
+          <li><a href="#gallery">Media</a></li>
+        </ul>
+
+        <div class="flex items-center gap-6">
+          <button class="btn btn-secondary md-hidden" id="mobile-menu-btn" style="padding: 0.75rem; border-radius: 50%;">
+            <iconify-icon icon="lucide:menu" width="24"></iconify-icon>
+          </button>
+          <a href="#" class="btn btn-primary" id="book-ride-btn" style="padding: 0.75rem 1.75rem; border-radius: 12px;">Inquire Now</a>
+        </div>
+      </div>
+      
+      <!-- Mobile Menu -->
+      <div id="mobile-menu">
+        <button id="close-menu" class="modal-close" style="top: 2rem; right: 2rem;">
+          <iconify-icon icon="lucide:x" width="32"></iconify-icon>
+        </button>
+        <div class="flex flex-col items-center">
+            <a href="#inventory" class="m-nav-link">Inventory</a>
+            <a href="#features" class="m-nav-link">Engineering</a>
+            <a href="#reviews" class="m-nav-link">Experiences</a>
+            <a href="#gallery" class="m-nav-link">Media</a>
+            <a href="#" class="btn btn-primary mt-12">Book Consultation</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <div class="container fade-in">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span>30 Superbikes Available Today</span>
+        </div>
+
+        <h1 class="hero-title">
+          Master the <br />
+          <span class="gradient-text">Art of Speed.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+            Where precision engineering meets pure emotion. Discover the world's most exclusive collection of high-performance motorcycles.
+        </p>
+
+        <div class="flex flex-col md-flex-row items-center justify-center gap-6">
+          <a href="#inventory" class="btn btn-primary" style="border-radius: 16px;">
+            Explore Collection
+            <iconify-icon icon="lucide:arrow-right" width="20"></iconify-icon>
+          </a>
+          <a href="#" class="btn btn-secondary" style="border-radius: 16px;">Technical Support</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="container" style="padding: 100px 0;">
+        <div class="section-heading fade-in" style="text-align: center;">
+            <p class="section-label">Engineering</p>
+            <h2 class="section-title">The Corsa Edge</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">
+                    <iconify-icon icon="lucide:cpu" width="32"></iconify-icon>
+                </div>
+                <h3>Advanced Telemetry</h3>
+                <p style="color: var(--zinc-500); font-size: 0.875rem; margin-top: 1rem;">Real-time performance tracking and cloud diagnostics for every machine in our fleet.</p>
+            </div>
+            <div class="feature-card fade-in" style="animation-delay: 0.1s;">
+                <div class="feature-icon">
+                    <iconify-icon icon="lucide:gauge" width="32"></iconify-icon>
+                </div>
+                <h3>Precision Tuning</h3>
+                <p style="color: var(--zinc-500); font-size: 0.875rem; margin-top: 1rem;">Every motorcycle is calibrated by expert technicians for optimal track and road performance.</p>
+            </div>
+            <div class="feature-card fade-in" style="animation-delay: 0.2s;">
+                <div class="feature-icon">
+                    <iconify-icon icon="lucide:shield-check" width="32"></iconify-icon>
+                </div>
+                <h3>Certified Heritage</h3>
+                <p style="color: var(--zinc-500); font-size: 0.875rem; margin-top: 1rem;">Full ownership history and 150-point inspection certification on all exclusive models.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section (Sticky) -->
+    <section class="sticky-filter">
+      <div class="container">
+        <div class="flex flex-col md-flex-row gap-6 items-center justify-between">
+          <div class="search-box">
+            <iconify-icon
+              icon="lucide:search"
+              style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--zinc-500);"
+              width="20"
+            ></iconify-icon>
+            <input
+              type="text"
+              placeholder="Search by model or brand..."
+              class="search-input"
+            />
+          </div>
+
+          <div class="flex gap-4 items-center w-full md-w-auto">
+            <select id="brand-filter" class="filter-select" style="flex: 1;">
+              <option value="all">All Brands</option>
+              <option value="Ducati">Ducati</option>
+              <option value="BMW">BMW</option>
+              <option value="Yamaha">Yamaha</option>
+              <option value="Kawasaki">Kawasaki</option>
+              <option value="Aprilia">Aprilia</option>
+              <option value="Suzuki">Suzuki</option>
+              <option value="Honda">Honda</option>
+              <option value="Triumph">Triumph</option>
+            </select>
+
+            <select id="sort-filter" class="filter-select" style="flex: 1;">
+              <option value="featured">Featured</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+              <option value="newest">Newest First</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inventory Grid -->
+    <section id="inventory" class="container">
+      <div class="section-heading fade-in">
+        <p class="section-label">Inventory</p>
+        <h2 class="section-title">New Arrivals</h2>
+      </div>
+
+      <div id="bike-grid" class="bike-grid">
+        <!-- Injected via JS -->
+        <div class="flex justify-center items-center" style="grid-column: 1/-1; padding: 100px 0;">
+           <iconify-icon icon="lucide:loader-2" class="animate-spin" width="32" style="color: var(--accent);"></iconify-icon>
+        </div>
+      </div>
+      
+      <div class="flex justify-center mt-12">
+        <button id="load-more" class="btn btn-secondary" style="border-radius: 12px; padding: 1rem 3rem;">View More Machines</button>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="container" style="padding: 120px 0;">
+      <div class="section-heading fade-in" style="text-align: center;">
+        <p class="section-label">Experiences</p>
+        <h2 class="section-title">Client Satisfaction</h2>
+      </div>
+      <div class="grid md-grid-cols-2 lg-grid-cols-3">
+        <div class="feature-card fade-in" style="text-align: left; padding: 2.5rem;">
+          <div class="flex items-center gap-4 mb-6">
+            <img src="https://i.pravatar.cc/150?u=1" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent);">
+            <div>
+              <h4 style="font-size: 1.125rem;">James Wilson</h4>
+              <p style="font-size: 0.75rem; color: var(--zinc-500);">Ducati Collector</p>
+            </div>
+          </div>
+          <p style="color: var(--zinc-400); font-style: italic;">"The level of expertise at Corsa is unparalleled. They don't just sell bikes; they provide a gateway to professional racing culture."</p>
+        </div>
+        <div class="feature-card fade-in" style="text-align: left; padding: 2.5rem; animation-delay: 0.1s;">
+          <div class="flex items-center gap-4 mb-6">
+            <img src="https://i.pravatar.cc/150?u=2" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent);">
+            <div>
+              <h4 style="font-size: 1.125rem;">Sarah Chen</h4>
+              <p style="font-size: 0.75rem; color: var(--zinc-500);">BMW Enthusiast</p>
+            </div>
+          </div>
+          <p style="color: var(--zinc-400); font-style: italic;">"Corsa handled the entire cross-border acquisition of my M1000RR seamlessly. Their white-glove service is truly remarkable."</p>
+        </div>
+        <div class="feature-card fade-in" style="text-align: left; padding: 2.5rem; animation-delay: 0.2s;">
+          <div class="flex items-center gap-4 mb-6">
+            <img src="https://i.pravatar.cc/150?u=3" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent);">
+            <div>
+              <h4 style="font-size: 1.125rem;">Alex Rivera</h4>
+              <p style="font-size: 0.75rem; color: var(--zinc-500);">Track Day Specialist</p>
+            </div>
+          </div>
+          <p style="color: var(--zinc-400); font-style: italic;">"I found a rare RSV4 Factory through Corsa's private network. The tech specs were exactly as described. Best in the business."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" style="background: var(--zinc-950); padding: 100px 0;">
+      <div class="container">
+        <div class="section-heading fade-in">
+          <p class="section-label">Media</p>
+          <h2 class="section-title">Visual Excellence</h2>
+        </div>
+        <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+          <div class="image-container fade-in" style="border-radius: 24px; aspect-ratio: 1;">
+            <img src="images/bike1.jpg" alt="Gallery" onerror="this.src='https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=800';">
+          </div>
+          <div class="image-container fade-in" style="border-radius: 24px; aspect-ratio: 1; animation-delay: 0.1s;">
+            <img src="images/bike2.jpg" alt="Gallery" onerror="this.src='https://images.unsplash.com/photo-1622185135505-2d795043906a?q=80&w=800';">
+          </div>
+          <div class="image-container fade-in" style="border-radius: 24px; aspect-ratio: 1; animation-delay: 0.2s;">
+            <img src="images/bike3.jpg" alt="Gallery" onerror="this.src='https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?q=80&w=800';">
+          </div>
+          <div class="image-container fade-in" style="border-radius: 24px; aspect-ratio: 1; animation-delay: 0.3s;">
+            <img src="images/bike4.jpg" alt="Gallery" onerror="this.src='https://images.unsplash.com/photo-1614165936126-2ed18e471b9b?q=80&w=800';">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed View Modal -->
+    <div id="bike-modal" class="modal-overlay">
+      <div class="modal-container">
+        <button class="modal-close"><iconify-icon icon="lucide:x" width="24"></iconify-icon></button>
+        <div id="modal-content" class="modal-body">
+          <!-- Dynamic Content -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" title="Back to Top">
+      <iconify-icon icon="lucide:arrow-up" width="24"></iconify-icon>
+    </button>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a href="#" class="logo">
+              <iconify-icon icon="lucide:zap" width="28" style="color: var(--accent);"></iconify-icon>
+              <span>CORSA</span>
+            </a>
+            <p style="color: var(--zinc-500); font-size: 0.875rem; margin-top: 1.5rem; max-width: 300px;">
+                Setting the global standard for high-performance motorcycle acquisition and technical excellence.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4>Global Platform</h4>
+            <ul>
+              <li><a href="#inventory">Current Inventory</a></li>
+              <li><a href="#">Private Collection</a></li>
+              <li><a href="#">Technical Specs</a></li>
+              <li><a href="#">Shipping & Logistics</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Concierge</h4>
+            <ul>
+              <li><a href="#">Consultation</a></li>
+              <li><a href="#">Track Support</a></li>
+              <li><a href="#">Financing</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Follow Us</h4>
+            <div class="flex gap-6" style="margin-top: 1rem;">
+              <a href="#"><iconify-icon icon="lucide:instagram" width="22"></iconify-icon></a>
+              <a href="#"><iconify-icon icon="lucide:twitter" width="22"></iconify-icon></a>
+              <a href="#"><iconify-icon icon="lucide:youtube" width="22"></iconify-icon></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2024 CORSA Performance Ltd. All rights reserved.</p>
+          <div class="flex gap-8">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

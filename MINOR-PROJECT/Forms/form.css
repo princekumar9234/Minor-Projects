@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+  align-items: center;
+  justify-content: center;
+  display:flex;
+  border: 2px black;
+  transform: scale(0.9);
+}
+.cantiner{
+  border: 2px solid black;
+box-shadow: 0 0 20px rgba(64, 21, 21, 0.2);
+width: 800px;
+}
+
+.header {
+  background: #4CAF50;
+  color: white;
+  padding: 8px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bolder;
+  border-bottom: 2px solid #d6f1d7;
+  height: 90px;
+}
+span{
+  position: relative;
+  top: 15px;
+  font-family: arial;
+}
+label {
+  display: block;
+  margin-top: 1px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form h2{
+  position: relative;
+  left: 2px;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+width: 790px;
+ position: relative;
+ left: 2px;
+ 
+
+}
+
+textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+button {
+  margin-top: 2px;
+  width: 10%;
+  padding: 1px;
+  background: #7f8c7f;
+  border: none;
+  color: rgb(57, 67, 172);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+footer {
+  padding: 2px;
+  font-size: 1px;
+  color: #fff;
+  background: #9f8a8a;
+  justify-content: center;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+
+}

@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 50px 30px;
+  font-size: 20px;
+  padding: 8px;
+  justify-content: center;
+  align-items: center;
+  background-color: #99582a;
+}
+.cantiner {
+  background-color: #d6ce93;
+  padding: 5px 20px 15px 2px;
+  border: 2px solid gray;
+  border-radius: 5px;
+  justify-content: center;
+  align-items: center;
+  width: 700px;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+  margin-left: 10rem;
+  font-weight: bold;
+  font-size: 20px;
+  color: black;
+}
+.head {
+  text-decoration: underline;
+}
+.heading-two {
+  text-align: center;
+  text-decoration: underline;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  margin: 10px;
+  background-color: #eff6e0;
+  padding-left: 0;
+  color: black;
+  opacity: 0.5;
+}
+.fieldset {
+  background-color: #eff6e0;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  padding: 5px 2px 15px 2px;
+  color: black;
+  font-weight: bold;
+  width: 100%;
+  margin-left: 10px;
+  opacity: 0.5;
+}
+.head {
+  text-align: center;
+}
+.button {
+  font-weight: bold;
+  font-size: 2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  margin: 0.2rem;
+  padding: 0.2rem;
+  gap: 20px;
+  opacity: 0.7;
+}
+.button :hover {
+  background-color: #f6ae2d;
+  opacity: 1;
+}
+.button-submit {
+  width: 20rem;
+  font-size: 2rem;
+  border: none;
+  border-radius: 50px;
+}
+.button-reset {
+  width: 20rem;
+  font-size: 2rem;
+  border: none;
+  border-radius: 50px;
+}
